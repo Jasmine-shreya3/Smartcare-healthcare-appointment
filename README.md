@@ -48,3 +48,79 @@ The project uses React.js for frontend development and Spring Boot for backend d
 ---
 
 ## Project Structure
+│
+├── frontend
+│ ├── src
+│ ├── public
+│ └── package.json
+│
+└── backend
+├── src
+├── pom.xml
+└── application.properties
+
+---
+
+## Backend APIs
+
+### Patient API
+
+- GET `/api/patients` - View all patients
+- POST `/api/patients` - Add patient details
+- PUT `/api/patients/{id}` - Update patient details
+- DELETE `/api/patients/{id}` - Delete patient details
+
+---
+
+## API Testing
+
+- REST APIs were tested using Postman.
+- API responses were verified.
+- Data storage was checked using MySQL Workbench.
+
+---
+
+## How to Run
+
+### Backend
+
+Run Spring Boot application:
+mvn spring-boot:run
+
+
+Backend runs on:
+
+
+http://localhost:8080
+
+
+### Frontend
+
+Install dependencies:
+
+
+npm install
+
+
+Run React application:
+
+
+npm run dev
+
+
+Frontend runs on:
+
+
+http://localhost:5173
+
+
+---
+
+## Database
+
+Database: MySQL
+
+Tables:
+- Patient
+- Doctor
+- Appointment
